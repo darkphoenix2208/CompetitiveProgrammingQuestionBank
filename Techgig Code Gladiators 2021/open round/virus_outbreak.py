@@ -26,4 +26,5 @@ for i in range(N):
     result = isSubsequence(V,B)
     if result == True:
         print("POSITIVE")
-    else:   
+    else:
+        print("NEGATIVE")

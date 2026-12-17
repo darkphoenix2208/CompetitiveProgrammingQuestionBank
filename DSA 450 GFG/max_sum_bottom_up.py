@@ -4,6 +4,7 @@
 #Approach 2 - Bottom Up approach 
 
 
+class Solution:
     def maxSum(self, n): 
         # code here
         dp = [0]*(n+1)

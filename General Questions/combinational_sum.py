@@ -39,10 +39,10 @@ class Solution:
         # Remove duplicate and sort since each element can be repeated 
         # in combination either way.
         # Removing duplicates here helps us avoid removing them from the final result.
-        A=sorted(set(A))
-        # if the target sum is less than 2 or the lis A is empty,
+        A = sorted({value for value in A if value > 0})
+        # If the target is nonpositive or there are no positive candidates,
         # then retirn an empty list
-        if B<2 or len(A)==0:
+        if B < 1 or not A:
             return []
 
         
@@ -67,7 +67,7 @@ class Solution:
             self.find(result, comb, A, B, i)
             comb.pop()
                 
- '''
+'''
  
 Sample Input : A  = [2,3,5], B = 8 
 Output:  
